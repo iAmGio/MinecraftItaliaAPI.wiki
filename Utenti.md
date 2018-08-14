@@ -1,0 +1,5 @@
+Per iniziare a capire come funziona l'API, partiremo dalle informazioni degli utenti tramite la classe `User`. Non essendoci alcun'interazione, tutti i metodi di questa classe utilizzano richieste GET e non POST (eccetto il log-in), di conseguenza si può definire un `User` un oggetto read-only.
+
+Per ottenere un oggetto di tipo `User`, si potranno usare due metodi statici: `User#fromName(String)` e `User#fromUid(long)`. Il primo richiederà in parametro il nome dell'utente, il secondo chiederà un long che corrisponde ad un UID (unique ID), ovvero un ID diverso per ogni utente. Entrambi i metodi ritornano `null` se l'utente non esiste.
+
+> **IMPORTANTE!** i risultati dei vari metodi _get_ della classe `User` non sono salvati in memoria, dunque sono parsati dal sito web ogni volta che i metodi vengono chiamati.
